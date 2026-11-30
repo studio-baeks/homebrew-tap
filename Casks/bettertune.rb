@@ -1,6 +1,6 @@
 cask "bettertune" do
   version "0.1.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "a25cc1494b3648cea1dc5f103c036e7e47d545cec919fdb5d03f8c918f1102c5"
 
   url "https://github.com/studio-baeks/BetterTune/releases/download/v#{version}/BetterTune.dmg",
       verified: "github.com/studio-baeks/BetterTune/"
